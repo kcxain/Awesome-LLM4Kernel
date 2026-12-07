@@ -41,6 +41,11 @@ Online page: https://kechang.xin/Awesome-LLM4Kernel/
 	- **Institution:** Stanford University  
 	- **Task:** Torch -> CUDA  
 
+- **kernelbench.com: Audited Agentic GPU Kernel & CUDA Optimization Leaderboard** [![Leaderboard](https://img.shields.io/badge/Leaderboard-Live-brightgreen)](https://kernelbench.com) [![Code](https://img.shields.io/github/stars/Infatoshi/kernelbench.com)](https://github.com/Infatoshi/kernelbench.com) [![Traces](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](https://huggingface.co/datasets/Infatoshi/kernelbench-cuda-traces)  
+	- Elliot Arledge  
+	- **Institution:** Independent  
+	- **Task:** Agentic CUDA Operators & Full-Model Decode Megakernels (Mega + CUDA, reward-hack audited)  
+
 - **TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators** [![Paper](https://img.shields.io/badge/ACL_findings-25-green)](https://aclanthology.org/2025.findings-acl.1183.pdf) [![Code](https://img.shields.io/github/stars/thunlp/TritonBench)](https://github.com/thunlp/TritonBench)  
 	- Jianling Li, ShangZhan Li, Zhenye Gao, Qi Shi, Yuxuan Li, Zefan Wang, Jiacheng Huang, WangHaojie WangHaojie, Jianrong Wang, Xu Han, Zhiyuan Liu, Maosong Sun  
 	- **Institution:** Tianjin University, Tsinghua University  
