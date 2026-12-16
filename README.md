@@ -26,6 +26,11 @@ Online page: https://kechang.xin/Awesome-LLM4Kernel/
 
 ## 📖 Benchmarks
 
+- **KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU** [![Paper](https://img.shields.io/badge/arXiv-26.12-red)](https://arxiv.org/abs/2612.24105) [![Website](https://img.shields.io/badge/Website-Live-orange)](https://kernelrank.github.io/)  
+	- Yuheng Si, Jiacheng Lu, Lingyi Du, Linye Lyu, Haoji Liu, Yuyue Huang, Weicheng Fang, Liangyu Wang, Kun Zhan, Nanfei Ye, Yu Liu, Cheng Zhuo, Xunzhao Yin, Yu Li
+	- **Institution:** Zhejiang University, Li Auto, Nankai University, KAUST, HiRun
+	- **Task:** Cross-accelerator kernel optimization benchmark (NVIDIA GPU | Zhenwu 810E PPU | Ascend 950PR NPU), 80-round hardware-feedback search
+
 - **SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits** [![Paper](https://img.shields.io/badge/arXiv-26.03-red)](https://arxiv.org/abs/2603.19173) [![Code](https://img.shields.io/github/stars/NVIDIA/SOL-ExecBench)](https://github.com/NVIDIA/SOL-ExecBench)  
 	- Edward Lin, Sahil Modi, Siva Kumar Sastry Hari, Qijing Huang, Zhifan Ye, Nestor Qin, Fengzhe Zhou, Yuan Zhang, Jingquan Wang, Sana Damani, Dheeraj Peri, Ouye Xie, Aditya Kane, Moshe Maor, Michael Behar, Triston Cao, Rishabh Mehta, Vartika Singh, Vikram Sharma Mailthody, Terry Chen, Zihao Ye, Hanfeng Chen, Tianqi Chen, Vinod Grover, Wei Chen, Wei Liu, Eric Chung, Luis Ceze, Roger Bringmann, Cyril Zeller, Michael Lightstone, Christos Kozyrakis, Humphrey Shi
 	- **Institution:** NVIDIA
